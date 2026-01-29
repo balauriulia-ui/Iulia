@@ -1,0 +1,32 @@
+body section {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9eed8;
+    margin: 0;
+    padding: 0;
+}
+#conteneur {
+    display: flex; 
+    justify-content: space-between; 
+    padding: 20px;
+}
+header, footer {
+    display: flex;
+    min-height: 140px;;
+    padding: 20px;
+}
+header {
+    display: flex;
+     justify-content: space-between;
+}     
+@media (max-width: 600px) {
+    .contact {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .contact img {
+        width: 40px;
+    }
+}

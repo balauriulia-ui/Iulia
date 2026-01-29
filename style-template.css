@@ -1,0 +1,114 @@
+/* ------- Selecters balises ------- */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5efe5;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+header, footer {
+    display: flex;
+    align-items: center; /* Centre verticalement */
+    height: 140px;
+    padding: 20px;
+    
+}
+
+header {
+     justify-content: space-between;
+}     
+
+
+section {
+    padding: 24px;
+}
+
+footer {
+    height: 80px;
+    justify-content: center; /* centre horizontalement */
+}
+
+
+/* ------- Selecters id ------- */
+#main-title {
+    position: relative;
+     font-family: "Roboto", sans-serif;
+     font-weight: 400;
+     font-optical-sizing: auto;
+     font-style: normal;
+     font-variation-settings:
+    "wdth" 100;
+
+}
+
+#background-main-title {
+    display: flex;
+    width: 100%;
+    height: 600px;
+    background-image: url("bkg.png");
+    background-size: cover;
+    background-position: top;
+    justify-content: center;
+    align-items: center;
+    
+}
+main {
+    justify-content: center;
+}    
+
+/* ------- Selecters class ------- */
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.opacity-5 {
+    opacity: 0.5;
+}
+
+#projet-section {
+    text-align: center;
+}
+.mon-bouton {
+  /* Couleurs et bordures */
+  background-color: #e6845e; /* Bleu */
+  color: rgb(13, 13, 13);
+  border: none;
+  border-radius: 8px; /* Coins arrondis */
+  
+  /* Espacement et taille */
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  
+  /* Interaction */
+  cursor: pointer;
+  transition: background 0.3s ease; /* Animation fluide */
+}
+
+/* Changement de couleur au survol de la souris */
+.mon-bouton:hover {
+  background-color: #314949;
+}
+.corner-radius {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+}
+
+ @media screen and (min-width: 1000px) {
+    p {
+        font-size: 1.5em;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+}
